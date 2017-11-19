@@ -1,1 +1,1 @@
-1. sudo apt-get install
+** Getting starting on windows**
