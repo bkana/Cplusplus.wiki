@@ -1,1 +1,0 @@
-** Getting starting on windows**
